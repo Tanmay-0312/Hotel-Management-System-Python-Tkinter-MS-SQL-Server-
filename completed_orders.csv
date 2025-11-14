@@ -1,0 +1,9 @@
+Order_ID,Customer,Item,Price,Prep_Time,Order_Time,Status
+1,Yns,Cheese Sandwich,120.00,7,2025-11-12 16:43:17,Completed
+2,Yns,French Fries,100.00,8,2025-11-12 16:43:17,Completed
+6,Yns,Tomato Soup,80.00,5,2025-11-13 15:14:46,Completed
+5,Yns,French Fries,100.00,8,2025-11-13 15:14:46,Completed
+8,Sny,Tomato Soup,80.00,5,2025-11-13 15:14:53,Completed
+7,Sny,Paneer Tikka,200.00,12,2025-11-13 15:14:53,Completed
+3,Abc,Cheese Sandwich,120.00,7,2025-11-13 15:14:58,Completed
+4,Abc,Paneer Tikka,200.00,12,2025-11-13 15:14:58,Completed
