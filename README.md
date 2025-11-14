@@ -1,0 +1,2 @@
+# Hotel-Management-System-Python-Tkinter-MS-SQL-Server-
+The Hotel Management System is a Python desktop application built using Tkinter and MS SQL Server to simplify hotel and restaurant operations. It provides tools for managing menu items, raw material inventory, and customer food orders while automatically generating PDF bills. Completed orders are saved to a CSV file for reporting and analytics.
